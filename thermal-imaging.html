@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mid-infrared thermal imaging · Ji Yang</title>
+<meta name="description" content="I built a single-pixel scanning camera around the lateral photodiode, with lens scanning, low-noise readout and image reconstruction in Python. With the detector at 200 K it records faces and hands with a noise-equivalent temperature difference of about 42 mK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="name" href="index.html">Ji Yang<span>杨霁</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#publications">Publications</a></li>
+        <li><a href="index.html#talks">Talks</a></li>
+        <li><a class="cv" href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page">
+    <p class="crumb"><a href="index.html#research">All research</a></p>
+    <h1 class="page-title cond">Mid-infrared thermal imaging</h1>
+    <p class="venue">Imaging with the lateral photovoltaic detector, <em>Nature Photonics</em> (2026) · <a href="lateral-pv.html">About the detector</a></p>
+    <div class="lead"><p>To show what the lateral photodiode can do outside a spectrometer, I built a single-pixel scanning camera around it. A ZnSe lens scans the scene across one 0.2 mm detector pixel in a cryostat, and the signal is amplified, filtered, sampled and rebuilt into an image.</p></div>
+    <ul class="keys"><li><b>~42 mK</b><span>noise-equivalent temperature difference at 200 K (1 ms)</span></li><li><b>2.5 mm</b><span>resolution at 35 cm with a 25 mm ZnSe lens</span></li><li><b>~12 mK</b><span>noise-equivalent temperature difference at 80 K (1 ms)</span></li></ul>
+
+      <section class="block">
+        <h2 class="cond">A single-pixel scanning camera</h2>
+        <p>A lens with a 25 mm focal length and 1-inch aperture is scanned by two motorized stages, moving the projected image across the 0.2 × 0.2 mm² detector in the cryostat. The amplified photocurrent is sampled at 10 kHz and the recorded array is rebuilt into an image. With the detector at 200 K, it resolves a face with glasses and a hand; the dark line across the hand is a room-temperature steel rod used to steady it during the scan.</p>
+        <figure class="plate"><img src="images/thermal-s7-ab.jpg" width="1943" height="560" loading="lazy" alt="Schematic of the single-pixel imaging system with scanning lens, cryostat, lateral photodiode, amplifier and program, next to thermal images of a face and a hand recorded at a detector temperature of 200 K."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Measuring the temperature resolution</h2>
+        <p>Two Peltier elements, one heated and one cooled to a 30 °C contrast, are imaged with the detector at 80 K and 200 K. The noise-equivalent temperature difference is the temperature contrast divided by the signal-to-noise ratio of the current step, giving about 12 mK at 80 K and 42 mK at 200 K for a 1 ms acquisition.</p>
+        <figure class="plate"><img src="images/thermal-s7-cd.jpg" width="2083" height="560" loading="lazy" alt="Current profiles across hot and cold Peltier elements at 80 K and 200 K, with a photo of the Peltier elements, and the scanned current maps at both temperatures."></figure>
+      </section>
+    <nav class="pager" aria-label="More research">
+      <a href="swir-imager.html">Short-wave infrared photodiodes and imager</a>
+      <a href="lateral-pv.html">Lateral photovoltaic infrared detectors</a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ji Yang. <a href="mailto:yangji@uchicago.edu">yangji@uchicago.edu</a>. Figures from the author’s publications.</div>
+</footer>
+
+</body>
+</html>

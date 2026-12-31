@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Short-wave infrared photodiodes and imager · Ji Yang</title>
+<meta name="description" content="A Bi₂S₃ electron transport layer blocks hole leakage in HgTe photodiodes, bringing the room-temperature dark current to the level of commercial InGaAs. I coated the photodiode stack directly on a 64 × 64 thin-film-transistor backplane, with 97% operable pixels, and imaged through silicon and smoke.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="name" href="index.html">Ji Yang<span>杨霁</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#publications">Publications</a></li>
+        <li><a href="index.html#talks">Talks</a></li>
+        <li><a class="cv" href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page">
+    <p class="crumb"><a href="index.html#research">All research</a></p>
+    <h1 class="page-title cond">Short-wave infrared photodiodes and imager</h1>
+    <p class="venue"><em>ACS Photonics</em> 10, 2226–2233 (2023), J. Yang, Y. Lv et al. · <a href="https://pubs.acs.org/apchd5/article-abstract/10/7/2226/336089/Bi2S3-Electron-Transport-Layer-Incorporation-for?redirectedFrom=fulltext" target="_blank" rel="noopener">Read the paper</a><br><em>Nano Letters</em> 22, 3465–3472 (2022), J. Yang, H. Hu et al. · <a href="https://doi.org/10.1021/acs.nanolett.2c00950" target="_blank" rel="noopener">Read the paper</a></p>
+    <div class="lead"><p>In the short-wave infrared, HgTe photodiodes can operate at room temperature, which makes them candidates for low-cost cameras. This work lowered the dark current of single devices, then integrated them into an imaging array.</p></div>
+    <ul class="keys"><li><b>1.6 × 10⁻⁵ A cm⁻²</b><span>dark current at −0.4 V, room temperature</span></li><li><b>64 × 64</b><span>pixels on a thin-film-transistor backplane</span></li><li><b>97%</b><span>operable pixels</span></li></ul>
+
+      <section class="block">
+        <h2 class="cond">The photodiode stack</h2>
+        <p>The short-wave infrared photodiode is a p-on-n stack: a thermally evaporated Bi₂S₃ electron transport layer on ITO, about 500 nm of HgTe dots, a thin Ag-doped HgTe hole layer and a Au contact. The cross-section shows dense layers with clean interfaces, and the photoresponse cuts off near 1.7 µm.</p>
+        <figure class="plate compact"><img src="images/swir-stack-nl.jpg" width="2049" height="630" loading="lazy" alt="Schematic of the ITO / Bi2S3 / HgTe / Ag:HgTe / Au photodiode, cross-sectional FIB-SEM image, and photoresponse spectrum with a 1.7 µm cutoff."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">A Bi₂S₃ electron transport layer</h2>
+        <p>Narrow-gap HgTe dots have a deep conduction band that common oxides such as ZnO and TiO₂ do not match. SCAPS simulations pointed to Bi₂S₃. A thermally evaporated Bi₂S₃ layer blocks holes at the ITO contact and lowers the room-temperature dark current to 1.6 × 10⁻⁵ A cm⁻² at −0.4 V, comparable to a commercial InGaAs photodiode with a similar cutoff.</p>
+        <figure class="plate"><img src="images/swir-etl.jpg" width="1600" height="449" loading="lazy" alt="Simulated band diagrams without and with the Bi2S3 layer, and dark and illuminated J–V curves."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">A 64 × 64 imager without flip-chip bonding</h2>
+        <p>Because the dots are processed from solution, I coated the photodiode stack directly on a commercial thin-film-transistor backplane with 500 µm pixels, read out row by row.</p>
+        <figure class="plate"><img src="images/swir-pixel.jpg" width="2200" height="490" loading="lazy" alt="Pixel stack of Bi2S3, HgTe quantum dots and Au on the thin-film-transistor backplane, and the row-by-row readout circuit."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Array uniformity</h2>
+        <p>97% of the pixels are operable and the response non-uniformity is 14%, mostly from the ring pattern that spin coating leaves in the film.</p>
+        <figure class="plate"><img src="images/swir-maps.jpg" width="1600" height="274" loading="lazy" alt="Photoresponse and dark-current maps of the 64 × 64 array with operable-pixel and non-uniformity figures."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Imaging at 1,550 nm</h2>
+        <p>Short-wave infrared light passes through silicon and scatters less in smoke. Water absorbs strongly at 1,550 nm, so it looks dark next to TCE.</p>
+        <figure class="plate"><img src="images/swir-demos.jpg" width="1600" height="383" loading="lazy" alt="Visible and short-wave infrared images through a silicon wafer, through smoke, and of vials of water and TCE."></figure>
+      </section>
+
+    <nav class="pager" aria-label="More research">
+      <a href="qd-synthesis.html">Quantum-dot synthesis and shape control</a>
+      <a href="thermal-imaging.html">Mid-infrared thermal imaging</a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ji Yang. <a href="mailto:yangji@uchicago.edu">yangji@uchicago.edu</a>. Figures from the author’s publications.</div>
+</footer>
+
+</body>
+</html>

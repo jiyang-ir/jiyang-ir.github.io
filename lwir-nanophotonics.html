@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long-wave infrared nanophotonics · Ji Yang</title>
+<meta name="description" content="Beyond 8 µm, HgTe dots absorb weakly and lose carriers quickly. I quantified both limits, then designed metal–insulator–metal antenna substrates in COMSOL that concentrate light in a 100 nm dot film, raising responsivity and detectivity about 20-fold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="name" href="index.html">Ji Yang<span>杨霁</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#publications">Publications</a></li>
+        <li><a href="index.html#talks">Talks</a></li>
+        <li><a class="cv" href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page">
+    <p class="crumb"><a href="index.html#research">All research</a></p>
+    <h1 class="page-title cond">Long-wave infrared nanophotonics</h1>
+    <p class="venue"><em>ACS Nano</em> 19, 17874–17883 (2025), J. Yang, A. Caillas, J. Feng, H. Zhang, X. Shen, S. Saha, P. Guyot-Sionnest · <a href="https://doi.org/10.1021/acsnano.5c04153" target="_blank" rel="noopener">Read the paper</a></p>
+    <div class="lead"><p>Room-temperature objects emit most strongly near 10 µm, but HgTe quantum dots in the long-wave infrared absorb weakly and lose their carriers quickly. I measured both limits, then used nanophotonic design to work around them.</p></div>
+    <ul class="keys"><li><b>~20×</b><span>higher responsivity and detectivity</span></li><li><b>12%</b><span>external quantum efficiency at 8.3 µm</span></li><li><b>10×</b><span>signal-to-noise of a DTGS detector</span></li></ul>
+
+      <section class="block">
+        <h2 class="cond">Limit 1: weak absorption</h2>
+        <p>The band-edge absorption coefficient is about 750 cm⁻¹ at 8.3 µm, roughly ten times lower than in the mid-wave. A 200 nm film absorbs only about 1.5% of the light per pass.</p>
+        <figure class="plate"><img src="images/lwir-absorption.jpg" width="1600" height="543" loading="lazy" alt="Absorption spectrum with several transitions at the band edge, optical constants, and photoconductor response without enhancement."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Limit 2: short carrier lifetime</h2>
+        <p>Photoluminescence measured with a home-built FTIR setup gives a quantum yield of about 10⁻⁵ at 85 K, about ten times lower than mid-wave dots. Combined with the measured absorption, this gives a radiative lifetime of about 2 µs but a non-radiative exciton lifetime of only about 50 ps at 85 K, so carriers recombine long before they cross a 10 µm electrode gap.</p>
+        <figure class="plate"><img src="images/lwir-lifetime.jpg" width="1937" height="590" loading="lazy" alt="Temperature-dependent photoluminescence spectra, photoluminescence quantum yield versus temperature, and radiative and non-radiative lifetimes versus temperature."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Metal–insulator–metal antennas designed in COMSOL</h2>
+        <p>A 950 nm amorphous-silicon spacer on a gold mirror, with gold crosses between the interdigitated electrodes, concentrates the TE field within about 100 nm of the antennas. The simulated absorption of a 100 nm film reaches 28% at 1,200 cm⁻¹, 32 times the reference. Thicker films red-shift the resonance but lose enhancement, so about 100 nm gives the best signal-to-noise ratio.</p>
+        <figure class="plate"><img src="images/lwir-mim-s11.jpg" width="2000" height="1083" loading="lazy" alt="Simulated absorption of the MIM and reference structures, top-view and side-view field maps under TE illumination, polarization-resolved absorption, absorption for different film thicknesses and the resulting enhancement factor."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Measurement matches simulation</h2>
+        <p>The measured responsivity follows the simulated TE and TM resonances, reaching 0.86 A W⁻¹ at 1,180 cm⁻¹ for TE at 1.8 V. The external quantum efficiency rises with bias to 12.5% at 8.3 µm, against 0.52% for the reference, and the TE detectivity peaks at 1.47 × 10¹⁰ Jones at 8.5 µm (0.8 V, 25 kHz), 21 times the reference.</p>
+        <figure class="plate"><img src="images/lwir-measured-4bce.jpg" width="2200" height="598" loading="lazy" alt="Responsivity spectra of the MIM and reference detectors, external quantum efficiency versus bias, and spectral detectivity at 0.8 V."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Noise and limitations</h2>
+        <p>Under bias, 1/f noise dominates and grows from 0.2 to 1.8 V, so the detectivity falls from 1.47 × 10¹⁰ Jones at 25 kHz to 3.3 × 10⁹ Jones at 500 Hz. Even so, the signal-to-noise ratio at 8.5 µm is about ten times that of the DTGS detector in the same FTIR. The detector is not yet background-limited (2.2 × 10¹⁰ Jones for this EQE and one polarization); stronger optical enhancement and longer exciton lifetimes are the remaining levers.</p>
+        <figure class="plate"><img src="images/lwir-noise.jpg" width="2200" height="588" loading="lazy" alt="Noise spectral density at biases from 0.2 to 1.8 V, detectivity versus bias at 500 Hz, 5 kHz and 25 kHz, and spectral ratio of repeated scans for the DTGS and HgTe detectors."></figure>
+      </section>
+
+    <nav class="pager" aria-label="More research">
+      <a href="lateral-pv.html">Lateral photovoltaic infrared detectors</a>
+      <a href="qd-synthesis.html">Quantum-dot synthesis and shape control</a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ji Yang. <a href="mailto:yangji@uchicago.edu">yangji@uchicago.edu</a>. Figures from the author’s publications.</div>
+</footer>
+
+</body>
+</html>

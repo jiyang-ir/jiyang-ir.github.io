@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lateral photovoltaic infrared detectors · Ji Yang</title>
+<meta name="description" content="A quantum-dot photodiode with no top electrode: HgTe dots on interdigitated Au/Ti and Pt electrodes form an in-plane p–n junction through asymmetric metal–Hg interactions. The same electrodes act as optical resonators, giving 70% external quantum efficiency at 4 µm and background-limited operation up to 160 K, and the design extends to 2 µm and 8.2 µm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="name" href="index.html">Ji Yang<span>杨霁</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#publications">Publications</a></li>
+        <li><a href="index.html#talks">Talks</a></li>
+        <li><a class="cv" href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page">
+    <p class="crumb"><a href="index.html#research">All research</a></p>
+    <h1 class="page-title cond">Lateral photovoltaic infrared detectors</h1>
+    <p class="venue"><em>Nature Photonics</em> (2026), J. Yang, A. Caillas, J. Feng, P. Guyot-Sionnest · <a href="https://doi.org/10.1038/s41566-026-02065-0" target="_blank" rel="noopener">Read the paper</a> · <a href="https://news.uchicago.edu/story/thinking-laterally-uchicago-scientists-create-new-inexpensive-infrared-sensor" target="_blank" rel="noopener">UChicago News story</a> · In the news: <a href="https://phys.org/news/2026-12-laterally-scientists-inexpensive-infrared-sensor.html" target="_blank" rel="noopener">Phys.org</a>, <a href="https://scitechdaily.com/a-tiny-design-change-could-make-infrared-cameras-dramatically-cheaper/" target="_blank" rel="noopener">SciTechDaily</a></p>
+    <div class="lead"><p>Quantum-dot photodiodes usually sandwich the film between two electrodes, and the top electrode absorbs much of the infrared light it should let through. We removed it.</p><p>HgTe dots coated on interdigitated Au/Ti and Pt electrodes form a lateral p–n junction, because Hg interacts differently with the two metals. The same electrodes concentrate light in the dot film and collect carriers across a gap matched to the ~1 µm diffusion length. The work is the subject of US patent application 64/085122.</p></div>
+    <ul class="keys"><li><b>70%</b><span>external quantum efficiency at 4 µm, 80 K</span></li><li><b>160 K</b><span>background-limited operation</span></li><li><b>±5%</b><span>detectivity drift over 222 days</span></li></ul>
+
+      <section class="block">
+        <h2 class="cond">Why a lateral photodiode</h2>
+        <p>Photovoltaic quantum-dot detectors give lower noise than photoconductors, which need a bias and suffer from 1/f noise and drift. Until now, however, these photodiodes have been vertical stacks: infrared light has to pass through a top electrode, which must stay very thin (below 50 nm ITO, 10 nm Ag or 3 nm Pt/4 nm Au) and then adds series resistance. This trade-off between transmission and resistance gets worse at longer wavelengths, larger areas and higher temperatures, and no quantum-dot photodiode had yet worked in the long-wave infrared. Placing both contacts side by side under the film removes the top electrode altogether.</p>
+        <figure class="plate compact"><img src="images/featured-np-v3.jpg" width="2413" height="774" loading="lazy" alt="Two framed panels: a vertical photodiode with a thin top contact, and the lateral photodiode with no top electrode together with its rectifying J–V curves of the lateral detector at 80 K under background and blackbody, with the 295 K curves as inset."></figure>
+        <div style="margin-top:32px;max-width:720px"><table class="sheet">
+            <caption>Mid-wave IR device</caption>
+            <tr><th scope="row">Peak external quantum efficiency</th><td>70% at 80 K; 39% at 295 K</td></tr>
+            <tr><th scope="row">Specific detectivity</th><td>4 × 10¹² Jones at 80 K (cold shield)</td></tr>
+            <tr><th scope="row">Background-limited operation</th><td>Up to 160 K</td></tr>
+            <tr><th scope="row">Dark rectification ratio</th><td>4,000 at ±0.25 V, 80 K</td></tr>
+            <tr><th scope="row">Rise / fall time</th><td>240 / 190 ns at 80 K</td></tr>
+            <tr><th scope="row">NETD (1 ms)</th><td>~42 mK at 200 K</td></tr>
+            <tr><th scope="row">Stability</th><td>Within ±5% over 222 days</td></tr>
+          </table></div>
+      </section>
+      <section class="block">
+        <h2 class="cond">How the junction forms</h2>
+        <p>On-chip field-effect transistors next to the detector track the doping beside each metal. After 8 h of HgI₂ vapour at 80 °C, the Au/Ti transistor converts from p- to n-type, the Pt transistor stays p-type, and the detector turns from an ohmic resistor into a rectifying diode.</p>
+        <figure class="plate"><img src="images/pv-fet-combo.jpg" width="2400" height="479" loading="lazy" alt="Multi-terminal test chip with an Au/Ti–Pt detector, an Au/Ti FET and a Pt FET, with transfer curves of both transistors and J–V curves of the detector, as fabricated and after 8 h of HgI2 vapour."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Proposed mechanism</h2>
+        <p>Hg amalgamates with Au but not with Pt. The Au/Ti electrode therefore acts as a local Hg reservoir that n-dopes the neighbouring dots, while the film near Pt stays p-type, forming an in-plane p–n junction.</p>
+        <figure class="plate"><img src="images/doping-mechanism.jpg" width="1600" height="335" loading="lazy" alt="Schematic of the doping distribution before and after HgI2 vapour treatment: an n-doped region forms around the Au/Ti electrode while the film near Pt stays p-type."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Electrode gap matched to the diffusion length</h2>
+        <p>Devices with gaps from 0.5 to 4 µm show similar photocurrent at 0.5 and 1 µm and lower photocurrent at 2 and 4 µm, so the carrier diffusion length is about 1 µm. The series resistance scales with the gap and is set by the quantum-dot film, not the metal electrodes.</p>
+        <figure class="plate"><img src="images/pv-gaps-paper.jpg" width="2400" height="661" loading="lazy" alt="Scanning electron micrographs of electrodes with 0.5, 1, 2 and 4 µm gaps, J–V curves of the corresponding detectors at 80 K, and series resistance versus L/W compared with the calculated quantum-dot film resistance."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Rectifying, background-limited and fast</h2>
+        <p>The mid-wave device rectifies strongly at 80 K, becomes background-limited below about 160 K, and responds in 240 ns (rise) and 190 ns (fall).</p>
+        <figure class="plate"><img src="images/pv-perf.jpg" width="1600" height="456" loading="lazy" alt="J–V curves at 80 K, temperature-dependent detectivity with the background-limited region, and the transient response."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Electrodes as optical resonators</h2>
+        <p>With a SiO₂ spacer and gold back reflector, the electrodes focus light into the dot layer between them. Changing the electrode width shifts the resonance as simulated, and the peak external quantum efficiency reaches 70% at 80 K and 39% at room temperature.</p>
+        <figure class="plate"><img src="images/pv-resonance.jpg" width="1600" height="622" loading="lazy" alt="Simulated field maps and measured external quantum efficiency for TE and TM polarization, and resonance tuning with electrode width."></figure>
+      </section>
+      <section class="block">
+        <h2 class="cond">Across the infrared</h2>
+        <p>The same architecture works at 2 µm and 8.2 µm by changing only the dot size and electrode geometry. At 8.2 µm it is the first colloidal quantum-dot photovoltaic detector in the long-wave infrared, with much less 1/f noise than a photoconductor. Thermal imaging with these detectors has its <a href="thermal-imaging.html">own page</a>.</p>
+        <figure class="plate"><img src="images/lwir-across.jpg" width="2200" height="634" loading="lazy" alt="Simulated long-wave field map, flat noise spectrum at zero bias, and external quantum efficiency of the lateral photodiode compared with a photoconductor."></figure>
+      </section>
+
+    <nav class="pager" aria-label="More research">
+      <a href="thermal-imaging.html">Mid-infrared thermal imaging</a>
+      <a href="lwir-nanophotonics.html">Long-wave infrared nanophotonics</a>
+    </nav>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ji Yang. <a href="mailto:yangji@uchicago.edu">yangji@uchicago.edu</a>. Figures from the author’s publications.</div>
+</footer>
+
+</body>
+</html>
